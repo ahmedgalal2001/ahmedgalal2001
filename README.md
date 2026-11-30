@@ -36,4 +36,4 @@ Most of my work lives in private company repositories. The public repos here are
 
 ## Contact
 
-[LinkedIn](https://linkedin.com/in/ahmedgalal12) · ahmedgalalmohamed912@gmail.com
+[LinkedIn](https://linkedin.com/in/ahmedgalal2001/) · ahmedgalalmohamed912@gmail.com
